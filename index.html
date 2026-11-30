@@ -3,78 +3,100 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>LuxeHair NG — Raw &amp; Virgin Luxury Wigs | Lagos &amp; Abuja</title>
+  <title>LuxeHair NG — Raw Donor &amp; HD Lace Luxury Wigs | Lagos &amp; Abuja</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
-    body { font-family: 'Plus Jakarta Sans', sans-serif; background: #0c0a09; color: #fafaf9; }
+    body { font-family: 'Plus Jakarta Sans', sans-serif; background: #090807; color: #fafaf9; }
     .serif { font-family: 'Cormorant Garamond', serif; }
-    .gold-grad { background: linear-gradient(135deg, #f5d08a 0%, #d4a045 50%, #f3d48c 100%); }
-    .gold-text { background: linear-gradient(135deg, #f5d08a 0%, #d4a045 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .gold-grad { background: linear-gradient(135deg, #f6d592 0%, #c99235 55%, #f2cf84 100%); }
+    .gold-text { background: linear-gradient(135deg, #f6d592 0%, #d49b3b 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
   </style>
 </head>
 <body class="min-h-screen flex flex-col">
 
-  <!-- Top Promo Banner -->
-  <div class="bg-amber-500/15 border-b border-amber-400/20 text-amber-200 text-xs text-center py-2 px-4 font-medium">
-    ✨ December Rush Ready • Same-Day Dispatch in Lagos &amp; Abuja • <span class="underline cursor-pointer" onclick="openChat('Hi! Tell me about your December wig deals')">Chat with our 24/7 AI Concierge</span>
+  <!-- Top Announcement -->
+  <div class="bg-amber-500/15 border-b border-amber-400/20 text-amber-200 text-[11px] sm:text-xs text-center py-2 px-4 font-medium">
+    ✨ December Collection Live • Same-Day Dispatch in Lagos &amp; Abuja • <button onclick="openChat('Hi! Tell me about your December wig deals')" class="underline font-bold cursor-pointer">Chat with 24/7 AI Stylist</button>
   </div>
 
-  <!-- Header -->
-  <header class="sticky top-0 z-30 backdrop-blur-md bg-stone-950/85 border-b border-stone-800/80">
-    <div class="max-w-5xl mx-auto px-4 py-3.5 flex items-center justify-between">
+  <!-- Navbar -->
+  <header class="sticky top-0 z-30 backdrop-blur-md bg-stone-950/90 border-b border-stone-800/80">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
       <div class="flex items-center gap-2.5">
-        <div class="w-9 h-9 rounded-full gold-grad text-stone-950 font-bold flex items-center justify-center text-lg serif">L</div>
+        <div class="w-9 h-9 rounded-full gold-grad text-stone-950 font-bold flex items-center justify-center text-lg serif shadow-md shadow-amber-500/20">L</div>
         <div>
-          <div class="serif text-xl font-bold tracking-wide text-stone-100 leading-none">LuxeHair <span class="gold-text">NG</span></div>
-          <div class="text-[10px] uppercase tracking-widest text-stone-400">Raw Donor &amp; HD Lace</div>
+          <div class="serif text-xl sm:text-2xl font-bold tracking-wide text-stone-100 leading-none">LuxeHair <span class="gold-text">NG</span></div>
+          <div class="text-[9px] uppercase tracking-[0.22em] text-stone-400">Lagos • Abuja • Worldwide</div>
         </div>
       </div>
-      <button onclick="openChat()" class="px-3.5 py-2 rounded-full gold-grad text-stone-950 text-xs font-bold shadow-lg shadow-amber-500/20 hover:opacity-95 transition cursor-pointer">
-        💬 Test Live AI Bot
-      </button>
+
+      <div class="flex items-center gap-2.5">
+        <button onclick="openChat()" class="px-3.5 py-2 rounded-full bg-stone-900 border border-amber-400/40 text-amber-200 text-xs font-semibold hover:bg-amber-500/10 transition cursor-pointer hidden sm:inline-flex items-center gap-1.5">
+          <span>💬</span><span>Ask AI Stylist</span>
+        </button>
+        <button onclick="openBag()" class="px-3.5 py-2 rounded-full gold-grad text-stone-950 text-xs font-bold shadow-lg shadow-amber-500/20 flex items-center gap-1.5 cursor-pointer">
+          <span>🛍️ Bag</span>
+          <span id="bag-count" class="px-1.5 py-0.5 rounded-full bg-stone-950 text-amber-300 text-[10px] leading-none">0</span>
+        </button>
+      </div>
     </div>
   </header>
 
-  <!-- Hero -->
+  <!-- Editorial Visual Hero -->
   <section class="relative overflow-hidden border-b border-stone-800/70">
-    <div class="max-w-5xl mx-auto px-4 py-12 sm:py-16 grid md:grid-cols-2 gap-8 items-center">
-      <div class="space-y-5">
-        <span class="inline-block px-3 py-1 rounded-full bg-amber-500/10 border border-amber-400/30 text-amber-300 text-[11px] font-semibold uppercase tracking-wider">
-          Interactive Storefront + 24/7 WhatsApp AI Demo
+    <div class="max-w-6xl mx-auto px-4 py-8 sm:py-12 grid lg:grid-cols-12 gap-8 items-center">
+      <div class="lg:col-span-6 space-y-5">
+        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-400/30 text-amber-300 text-[11px] font-semibold uppercase tracking-wider">
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+          100% Raw Donor Hair • HD Invisible Lace
         </span>
-        <h1 class="serif text-4xl sm:text-5xl font-bold leading-tight text-stone-50">
-          Luxury Wigs That Sell <span class="gold-text">While You Sleep.</span>
+        <h1 class="serif text-4xl sm:text-6xl font-bold leading-[1.05] text-stone-50">
+          Silky, Melted Lace. <span class="gold-text italic">Zero Stress.</span>
         </h1>
-        <p class="text-sm sm:text-base text-stone-300 leading-relaxed">
-          Every shopper can browse lengths &amp; prices, ask questions in English, Pidgin, Yoruba, Igbo, or Hausa, and place orders 24/7 — with instant alerts sent to your WhatsApp.
+        <p class="text-sm sm:text-base text-stone-300 leading-relaxed max-w-lg">
+          Shop double-drawn Vietnamese Bone Straight, Peruvian Body Wave &amp; Burmese Curls. Not sure which length fits? Ask our 24/7 AI Hair Concierge in English, Pidgin, Yoruba, Igbo, or Hausa.
         </p>
         <div class="flex flex-wrap gap-3 pt-1">
-          <a href="#catalog" class="px-5 py-3 rounded-xl gold-grad text-stone-950 text-sm font-bold shadow-lg shadow-amber-500/20 hover:opacity-95 transition">
-            Browse Wig Catalog
+          <a href="#catalog" class="px-6 py-3.5 rounded-xl gold-grad text-stone-950 text-sm font-bold shadow-xl shadow-amber-500/20 hover:opacity-95 transition">
+            Shop Wigs Now ↓
           </a>
-          <button onclick="openChat('How much is 18-inch Vietnamese Bone Straight?')" class="px-5 py-3 rounded-xl bg-stone-900 border border-stone-700 hover:border-amber-400/50 text-stone-100 text-sm font-semibold transition cursor-pointer">
-            ✨ Chat with AI Concierge
+          <button onclick="openChat('How much is 18-inch Vietnamese Bone Straight?')" class="px-5 py-3.5 rounded-xl bg-stone-900 border border-stone-700 hover:border-amber-400/60 text-stone-100 text-sm font-semibold transition cursor-pointer">
+            💬 Ask AI About Lengths &amp; Prices
           </button>
+        </div>
+
+        <div class="grid grid-cols-3 gap-3 pt-3 border-t border-stone-800/80 text-center sm:text-left">
+          <div>
+            <div class="text-base sm:text-lg font-bold text-amber-300">Same Day</div>
+            <div class="text-[11px] text-stone-400">Lagos &amp; Abuja Delivery</div>
+          </div>
+          <div>
+            <div class="text-base sm:text-lg font-bold text-amber-300">13x4 HD</div>
+            <div class="text-[11px] text-stone-400">Melted Invisible Lace</div>
+          </div>
+          <div>
+            <div class="text-base sm:text-lg font-bold text-amber-300">24/7 AI</div>
+            <div class="text-[11px] text-stone-400">Instant Order Concierge</div>
+          </div>
         </div>
       </div>
 
-      <!-- Live Value Card -->
-      <div class="bg-stone-900/90 border border-stone-800 rounded-3xl p-5 space-y-3.5 shadow-2xl">
-        <div class="flex items-center justify-between border-b border-stone-800 pb-3">
-          <span class="text-xs font-bold text-amber-300 uppercase tracking-wider">⚡ What Your Customers Experience</span>
-          <span class="text-[10px] px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 font-semibold">Live 24/7</span>
-        </div>
-        <div class="space-y-2.5 text-xs text-stone-300">
-          <div class="p-3 rounded-xl bg-stone-950/80 border border-stone-800">
-            <strong class="text-stone-100">1. Instant Replies at 11 PM:</strong> Never lose December buyers because you were busy or asleep.
-          </div>
-          <div class="p-3 rounded-xl bg-stone-950/80 border border-stone-800">
-            <strong class="text-stone-100">2. Knows Your Exact Prices &amp; Lengths:</strong> Answers 14&quot;, 18&quot;, 22&quot;, HD lace &amp; delivery fees automatically.
-          </div>
-          <div class="p-3 rounded-xl bg-stone-950/80 border border-stone-800">
-            <strong class="text-stone-100">3. Alerts You Only When Ready to Pay:</strong> Confirmed orders drop straight onto your WhatsApp.
+      <!-- Hero Photo Showcase -->
+      <div class="lg:col-span-6 relative">
+        <div class="relative rounded-3xl overflow-hidden border border-amber-400/25 shadow-2xl shadow-amber-900/20 aspect-[4/5] max-h-[540px] mx-auto">
+          <img src="/images/hero-wig.jpg" alt="Vietnamese Bone Straight 22-inch HD Lace Wig" class="w-full h-full object-cover object-top" />
+          <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-transparent to-transparent"></div>
+          <div class="absolute bottom-4 left-4 right-4 bg-stone-950/85 backdrop-blur-md border border-stone-700/80 rounded-2xl p-3.5 flex items-center justify-between gap-3">
+            <div>
+              <div class="text-[10px] uppercase tracking-wider text-amber-300 font-bold">Featured Unit • In Stock</div>
+              <div class="serif text-lg font-bold text-white leading-tight">22&quot; Vietnamese Bone Straight</div>
+              <div class="text-xs text-stone-300">13x4 HD Lace • <span class="text-amber-300 font-bold">₦235,000</span></div>
+            </div>
+            <button onclick="openChat('I want the 22-inch Vietnamese Bone Straight (₦235,000)')" class="shrink-0 px-3.5 py-2.5 rounded-xl gold-grad text-stone-950 text-xs font-bold cursor-pointer">
+              Order Unit
+            </button>
           </div>
         </div>
       </div>
@@ -82,21 +104,51 @@
   </section>
 
   <!-- Catalog -->
-  <section id="catalog" class="max-w-5xl mx-auto px-4 py-12 flex-1 w-full">
-    <div class="flex items-end justify-between mb-6">
+  <section id="catalog" class="max-w-6xl mx-auto px-4 py-12 flex-1 w-full">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-7">
       <div>
-        <h2 class="serif text-3xl font-bold text-stone-100">Signature Collection</h2>
-        <p class="text-xs text-stone-400 mt-1">Select a length to preview live pricing or ask the AI assistant.</p>
+        <h2 class="serif text-3xl sm:text-4xl font-bold text-stone-100">Signature Wig Collection</h2>
+        <p class="text-xs text-stone-400 mt-1">Tap any length to update price, add to bag, or ask our AI assistant.</p>
+      </div>
+      <div class="flex flex-wrap gap-2" id="category-tabs">
+        <button onclick="setFilter('all')" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-bold gold-grad text-stone-950 cursor-pointer" data-cat="all">All Units</button>
+        <button onclick="setFilter('straight')" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-stone-900 border border-stone-700 text-stone-300 cursor-pointer" data-cat="straight">Straight &amp; Bobs</button>
+        <button onclick="setFilter('waves')" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-stone-900 border border-stone-700 text-stone-300 cursor-pointer" data-cat="waves">Waves &amp; Curls</button>
+        <button onclick="setFilter('bundles')" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-stone-900 border border-stone-700 text-stone-300 cursor-pointer" data-cat="bundles">Bundles</button>
       </div>
     </div>
 
-    <div id="product-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+    <div id="product-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+  </section>
+
+  <!-- Reviews Strip -->
+  <section class="border-t border-stone-800/70 bg-stone-950/70 py-10 px-4">
+    <div class="max-w-6xl mx-auto">
+      <h3 class="serif text-2xl font-bold text-center text-stone-100 mb-6">Loved by Baddies Across Lagos &amp; Abuja ✨</h3>
+      <div class="grid sm:grid-cols-3 gap-4 text-xs">
+        <div class="p-4 rounded-2xl bg-stone-900/80 border border-stone-800 space-y-2">
+          <div class="text-amber-300">★★★★★</div>
+          <p class="text-stone-300 leading-relaxed">&quot;Ordered my 18-inch Bone Straight at 11 PM through the AI chat and it arrived in Lekki by 2 PM next day. Lace melted like scalp!&quot;</p>
+          <div class="text-stone-400 font-semibold">— Chidinma O., Lekki Phase 1</div>
+        </div>
+        <div class="p-4 rounded-2xl bg-stone-900/80 border border-stone-800 space-y-2">
+          <div class="text-amber-300">★★★★★</div>
+          <p class="text-stone-300 leading-relaxed">&quot;The Burmese Curls volume is insane! No shedding and zero tangling even after 3 weeks.&quot;</p>
+          <div class="text-stone-400 font-semibold">— Zainab A., Wuse 2 Abuja</div>
+        </div>
+        <div class="p-4 rounded-2xl bg-stone-900/80 border border-stone-800 space-y-2">
+          <div class="text-amber-300">★★★★★</div>
+          <p class="text-stone-300 leading-relaxed">&quot;Loved how fast the assistant answered my Pidgin questions about lengths and dispatch fee before I paid.&quot;</p>
+          <div class="text-stone-400 font-semibold">— Tolu B., Ikeja GRA</div>
+        </div>
+      </div>
+    </div>
   </section>
 
   <!-- Footer -->
   <footer class="border-t border-stone-800/80 bg-stone-950 py-6 px-4 text-center text-xs text-stone-400">
-    <p>LuxeHair NG Demo Storefront • Powered by <span class="text-amber-300 font-semibold">24/7 AI Sales Concierge</span></p>
-    <p class="mt-1 text-[11px] text-stone-500">Want this customized with your brand logo, prices &amp; WhatsApp bot in 48 hours? Message the developer on WhatsApp.</p>
+    <p>LuxeHair NG • Luxury Hair Storefront + <span class="text-amber-300 font-semibold">24/7 AI Sales Concierge</span></p>
+    <p class="mt-1 text-[11px] text-stone-500">Demo storefront — ready to customize with your brand logo, wig photos, prices &amp; WhatsApp bot in 48 hours.</p>
   </footer>
 
   <!-- Floating AI Chat Button -->
@@ -106,7 +158,7 @@
   </button>
 
   <!-- AI Chat Drawer -->
-  <div id="chat-drawer" class="hidden fixed bottom-5 right-5 z-50 w-[92vw] max-w-sm bg-stone-950 border border-stone-700 rounded-3xl shadow-2xl flex flex-col overflow-hidden" style="height: 500px; max-height: 82vh;">
+  <div id="chat-drawer" class="hidden fixed bottom-5 right-5 z-50 w-[92vw] max-w-sm bg-stone-950 border border-stone-700 rounded-3xl shadow-2xl flex flex-col overflow-hidden" style="height: 510px; max-height: 82vh;">
     <div class="px-4 py-3.5 bg-stone-900 border-b border-stone-800 flex items-center justify-between">
       <div class="flex items-center gap-2.5">
         <div class="w-8 h-8 rounded-full gold-grad text-stone-950 font-bold flex items-center justify-center text-sm">A</div>
@@ -135,83 +187,127 @@
     </form>
   </div>
 
+  <!-- Shopping Bag Drawer -->
+  <div id="bag-drawer" class="hidden fixed inset-0 z-50 bg-black/70 backdrop-blur-xs flex justify-end">
+    <div class="w-full max-w-sm bg-stone-950 border-l border-stone-800 h-full flex flex-col p-5">
+      <div class="flex items-center justify-between border-b border-stone-800 pb-3">
+        <h3 class="serif text-2xl font-bold text-stone-100">Your Hair Bag</h3>
+        <button onclick="closeBag()" class="text-stone-400 hover:text-white text-2xl leading-none cursor-pointer">&times;</button>
+      </div>
+      <div id="bag-items" class="flex-1 overflow-y-auto py-4 space-y-3 text-xs"></div>
+      <div class="border-t border-stone-800 pt-4 space-y-3">
+        <div class="flex items-center justify-between text-sm font-bold">
+          <span class="text-stone-400">Subtotal</span>
+          <span id="bag-total" class="text-amber-300 text-lg">₦0</span>
+        </div>
+        <button onclick="checkoutViaAI()" class="w-full py-3 rounded-xl gold-grad text-stone-950 font-bold text-xs shadow-lg cursor-pointer">
+          ⚡ Checkout via 24/7 AI Concierge
+        </button>
+      </div>
+    </div>
+  </div>
+
   <script>
     const PRODUCTS = [
       {
         id: 'bone-straight',
+        cat: 'straight',
         name: 'Vietnamese Bone Straight',
         subtitle: 'Double Drawn • 13x4 HD Transparent Lace',
         badge: '🔥 Best Seller',
-        gradient: 'from-amber-900/40 via-stone-900 to-stone-950',
+        image: '/images/hero-wig.jpg',
         lengths: { '14"': 145000, '18"': 185000, '22"': 235000, '26"': 290000 }
       },
       {
         id: 'body-wave',
+        cat: 'waves',
         name: 'Peruvian Body Wave',
-        subtitle: '180% Density • 5x5 HD Closure',
+        subtitle: '180% Density • 5x5 HD Invisible Closure',
         badge: '✨ Soft Waves',
-        gradient: 'from-stone-800 via-stone-900 to-stone-950',
+        image: '/images/body-wave.jpg',
         lengths: { '16"': 120000, '20"': 155000, '24"': 195000 }
       },
       {
         id: 'bouncy-curls',
+        cat: 'waves',
         name: 'Burmese Bouncy Curls',
         subtitle: 'Glueless Ready-to-Wear • Full Volume',
         badge: '💫 December Hit',
-        gradient: 'from-rose-950/40 via-stone-900 to-stone-950',
+        image: '/images/bouncy-curls.jpg',
         lengths: { '14"': 135000, '18"': 175000 }
       },
       {
         id: 'piano-bob',
+        cat: 'straight',
         name: 'Piano Highlight Blunt Bob',
-        subtitle: 'Pre-Plucked • Bleached Knots',
+        subtitle: 'Pre-Plucked • Bleached Knots • Sharp Part',
         badge: '👑 Luxury Bob',
-        gradient: 'from-amber-950/50 via-stone-900 to-stone-950',
+        image: '/images/piano-bob.jpg',
         lengths: { '12"': 95000, '14"': 110000 }
       },
       {
         id: 'kinky-straight',
+        cat: 'straight',
         name: 'Kinky Straight Blowout',
         subtitle: '200% Density • Natural Silk Press Look',
         badge: 'Natural Texture',
-        gradient: 'from-stone-800 via-stone-900 to-stone-950',
+        image: '/images/kinky-straight.jpg',
         lengths: { '18"': 140000, '22"': 180000 }
       },
       {
         id: 'bundle-deal',
+        cat: 'bundles',
         name: 'Raw Donor 3 Bundles + Frontal',
-        subtitle: 'Unprocessed Virgin Hair • Can Bleach to #613',
+        subtitle: 'Unprocessed Virgin Hair • Can Bleach #613',
         badge: '🎁 Bundle Deal',
-        gradient: 'from-amber-900/30 via-stone-900 to-stone-950',
+        image: '/images/bundle-deal.jpg',
         lengths: { '18"+16"': 210000, '22"+18"': 265000 }
       }
     ];
 
     const selectedLength = {};
+    const bag = [];
     const chatHistory = [];
+    let activeFilter = 'all';
+
+    function setFilter(cat) {
+      activeFilter = cat;
+      document.querySelectorAll('.filter-btn').forEach((btn) => {
+        if (btn.dataset.cat === cat) {
+          btn.className = 'filter-btn px-3.5 py-1.5 rounded-full text-xs font-bold gold-grad text-stone-950 cursor-pointer';
+        } else {
+          btn.className = 'filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-stone-900 border border-stone-700 text-stone-300 cursor-pointer';
+        }
+      });
+      renderProducts();
+    }
 
     function renderProducts() {
       const grid = document.getElementById('product-grid');
-      grid.innerHTML = PRODUCTS.map((p) => {
+      const items = activeFilter === 'all' ? PRODUCTS : PRODUCTS.filter((p) => p.cat === activeFilter);
+      grid.innerHTML = items.map((p) => {
         const keys = Object.keys(p.lengths);
         if (!selectedLength[p.id]) selectedLength[p.id] = keys[0];
         const activeLen = selectedLength[p.id];
         const price = p.lengths[activeLen];
 
         return `
-          <div class="rounded-2xl border border-stone-800 bg-gradient-to-b ${p.gradient} p-5 flex flex-col justify-between space-y-4 hover:border-amber-400/40 transition">
-            <div class="space-y-2">
-              <div class="flex items-center justify-between">
-                <span class="text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-400/25">${p.badge}</span>
-                <span class="text-[11px] text-emerald-400 font-semibold">In Stock</span>
-              </div>
-              <h3 class="serif text-2xl font-bold text-stone-100">${p.name}</h3>
-              <p class="text-xs text-stone-400">${p.subtitle}</p>
+          <div class="rounded-3xl border border-stone-800 bg-stone-900/70 overflow-hidden flex flex-col justify-between hover:border-amber-400/50 transition group">
+            <div class="relative aspect-[4/5] overflow-hidden bg-stone-950">
+              <img src="${p.image}" alt="${p.name}" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500" />
+              <div class="absolute inset-0 bg-gradient-to-t from-stone-950/90 via-transparent to-transparent"></div>
+              <span class="absolute top-3 left-3 text-[10px] font-bold px-2.5 py-1 rounded-full bg-stone-950/80 backdrop-blur-sm text-amber-300 border border-amber-400/30">${p.badge}</span>
+              <span class="absolute top-3 right-3 text-[10px] font-bold px-2 py-1 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">In Stock</span>
             </div>
 
-            <div class="space-y-3">
+            <div class="p-4 flex flex-col justify-between flex-1 space-y-3">
               <div>
-                <div class="text-[10px] uppercase tracking-wider text-stone-400 mb-1.5">Select Length</div>
+                <h3 class="serif text-2xl font-bold text-stone-100 leading-tight">${p.name}</h3>
+                <p class="text-[11px] text-stone-400 mt-0.5">${p.subtitle}</p>
+              </div>
+
+              <div>
+                <div class="text-[10px] uppercase tracking-wider text-stone-400 mb-1.5">Length</div>
                 <div class="flex flex-wrap gap-1.5">
                   ${keys.map((len) => `
                     <button onclick="pickLen('${p.id}', '${len}')" class="px-2.5 py-1 rounded-lg text-xs font-semibold border cursor-pointer transition ${len === activeLen ? 'gold-grad text-stone-950 border-transparent' : 'bg-stone-950 text-stone-300 border-stone-700 hover:border-stone-500'}">${len}</button>
@@ -219,14 +315,19 @@
                 </div>
               </div>
 
-              <div class="flex items-center justify-between pt-2 border-t border-stone-800/80">
+              <div class="flex items-center justify-between pt-2 border-t border-stone-800/80 gap-2">
                 <div>
                   <div class="text-[10px] text-stone-400">Price</div>
                   <div class="text-lg font-bold text-amber-300">₦${price.toLocaleString()}</div>
                 </div>
-                <button onclick="openChat('I want the ${activeLen} ${p.name} (₦${price.toLocaleString()}). How fast can you deliver?')" class="px-3.5 py-2 rounded-xl bg-stone-950 border border-amber-400/40 hover:bg-amber-500/10 text-amber-200 text-xs font-bold transition cursor-pointer">
-                  Order via AI →
-                </button>
+                <div class="flex gap-1.5">
+                  <button onclick="openChat('Tell me about the ${activeLen} ${p.name} (₦${price.toLocaleString()})')" class="px-2.5 py-2 rounded-xl bg-stone-950 border border-stone-700 hover:border-amber-400/50 text-stone-200 text-[11px] font-semibold cursor-pointer">
+                    Ask AI
+                  </button>
+                  <button onclick="addToBag('${p.id}')" class="px-3 py-2 rounded-xl gold-grad text-stone-950 text-[11px] font-bold cursor-pointer">
+                    + Add
+                  </button>
+                </div>
               </div>
             </div>
           </div>
@@ -237,6 +338,58 @@
     function pickLen(id, len) {
       selectedLength[id] = len;
       renderProducts();
+    }
+
+    function addToBag(id) {
+      const p = PRODUCTS.find((x) => x.id === id);
+      if (!p) return;
+      const len = selectedLength[id];
+      const price = p.lengths[len];
+      bag.push({ name: p.name, len, price, image: p.image });
+      updateBagUI();
+      openBag();
+    }
+
+    function removeFromBag(idx) {
+      bag.splice(idx, 1);
+      updateBagUI();
+    }
+
+    function updateBagUI() {
+      document.getElementById('bag-count').textContent = String(bag.length);
+      const container = document.getElementById('bag-items');
+      if (bag.length === 0) {
+        container.innerHTML = '<div class="text-stone-500 text-center py-12">Your hair bag is empty. Add a unit to test checkout!</div>';
+      } else {
+        container.innerHTML = bag.map((item, idx) => `
+          <div class="flex items-center gap-3 p-2.5 rounded-2xl bg-stone-900 border border-stone-800">
+            <img src="${item.image}" class="w-12 h-14 object-cover rounded-xl" />
+            <div class="flex-1 min-w-0">
+              <div class="font-bold text-stone-100 truncate">${item.name}</div>
+              <div class="text-stone-400">${item.len} • <span class="text-amber-300 font-bold">₦${item.price.toLocaleString()}</span></div>
+            </div>
+            <button onclick="removeFromBag(${idx})" class="text-stone-500 hover:text-rose-400 text-sm px-1.5 cursor-pointer">✕</button>
+          </div>
+        `).join('');
+      }
+      const total = bag.reduce((s, i) => s + i.price, 0);
+      document.getElementById('bag-total').textContent = `₦${total.toLocaleString()}`;
+    }
+
+    function openBag() {
+      updateBagUI();
+      document.getElementById('bag-drawer').classList.remove('hidden');
+    }
+
+    function closeBag() {
+      document.getElementById('bag-drawer').classList.add('hidden');
+    }
+
+    function checkoutViaAI() {
+      if (bag.length === 0) return;
+      const summary = bag.map((i) => `${i.len} ${i.name} (₦${i.price.toLocaleString()})`).join(', ');
+      closeBag();
+      openChat(`I want to order: ${summary}. How do I pay and get delivery today?`);
     }
 
     function openChat(prefill) {
